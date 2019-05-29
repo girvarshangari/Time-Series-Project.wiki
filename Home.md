@@ -1,2 +1,2 @@
 **TIME SERIES PROJECT:**
-SKJKSJHDFKJHFKSFKJ
+As a data scientist, knowledge of 
